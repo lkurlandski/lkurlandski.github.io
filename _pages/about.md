@@ -27,6 +27,9 @@ I'm on the job market for research scientist positions starting mid-2027.
 ## News
 
 <ul class="news">
+  <li><span class="news__date">Dec 2026</span> <span><em>Don't Just Eat the EXE: Raw-Binary Malware Classifiers Need Structure and Scale</em> was accepted to SaTML 2027.</span></li>
+  <li><span class="news__date">Dec 2026</span> <span>I've been vibe-coding! Check out my new library, <a href="https://github.com/lkurlandski/blobhoard">blobhoard</a>.</span></li>
+  <li><span class="news__date">Dec 2026</span> <span>I've been vibe-coding! Check out my new library, <a href="https://github.com/lkurlandski/cmpool">cmpool</a>.</span></li>
   <li><span class="news__date">Apr 2026</span> <span><a href="https://dl.acm.org/doi/pdf/10.1145/3786159.3788477"><em>Towards Moving Target Defense for IoT Malware Detection</em></a> appeared at SERP4IoT 2026.</span></li>
   <li><span class="news__date">Feb 2026</span> <span><a href="https://www.ndss-symposium.org/wp-content/uploads/2026-s103-paper.pdf"><em>Beyond Raw Bytes: Towards Large Malware Language Models</em></a> appeared at NDSS 2026.</span></li>
   <li><span class="news__date">Jun 2025</span> <span><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11129592"><em>Do Fear the REAPIR: Adversarial Malware from API Replacement</em></a> appeared at WoRMA 2025.</span></li>
